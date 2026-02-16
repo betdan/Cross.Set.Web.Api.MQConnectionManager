@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CData.Sybase" Version="22.0.8389" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="StackExchange.Redis" Version="2.7.33" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MQConnectionManager.Business\MQConnectionManager.Business.csproj" />
+    <ProjectReference Include="..\MQConnectionManager.CrossCutting\MQConnectionManager.CrossCutting.csproj" />
+    <ProjectReference Include="..\MQConnectionManager.DataAccess.Contracts\MQConnectionManager.DataAccess.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>
+

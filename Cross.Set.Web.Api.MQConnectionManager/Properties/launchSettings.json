@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Cross.Set.Web.Api.MQConnectionManager": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://localhost:57219;http://localhost:57220"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+@Cross.Set.Web.Api.MQConnectionManager_HostAddress = http://localhost:5255
+
+GET {{Cross.Set.Web.Api.MQConnectionManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
